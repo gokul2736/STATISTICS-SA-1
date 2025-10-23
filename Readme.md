@@ -604,16 +604,22 @@ git clone https://github.com/gokul2736/STATISTICS-SA-1
 cd STATISTICS-SA-1
 ```
 
-### 2. Create and Activate a Virtual Environment
+### 2. Create a Virtual Environment
 ```bash
 python -m venv .venv
 ```
-### 3. Install Required Libraries
+
+### 3. Activate Virtual Environment
+```bash
+.venv\Scripts\activate
+```
+
+### 4. Install Required Libraries
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. How to Run the Programs
+### 5. How to Run the Programs
 Example: Running the T-Test Program
 ```bash
 python t-test.py
